@@ -20,7 +20,8 @@ class WikipediaResponseParserTest {
     void readsArticlesAndConvertsHtml() throws SearchException {
         String json = """
                 {"query":{"search":[
-                  {"pageid":11099,"title":"ЛЭТИ","snippet":"<span class=\\\"searchmatch\\\">ЛЭТИ</span> &amp; наука&nbsp;&#169;"},
+                  {"pageid":11099,"title":"ЛЭТИ",
+                   "snippet":"<span class=\\\"searchmatch\\\">ЛЭТИ</span> &amp; наука&nbsp;&#169;"},
                   {"pageid":7000000000,"title":"Java"}
                 ]}}
                 """;

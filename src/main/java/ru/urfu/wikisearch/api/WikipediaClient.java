@@ -64,7 +64,8 @@ public final class WikipediaClient implements SearchService {
         } catch (HttpTimeoutException exception) {
             throw new SearchException("Время ожидания ответа истекло. Повторите поиск.", exception);
         } catch (IOException exception) {
-            throw new SearchException("Не удалось связаться с Википедией. Проверьте подключение к интернету.", exception);
+            throw new SearchException(
+                    "Не удалось связаться с Википедией. Проверьте подключение к интернету.", exception);
         }
     }
 }
