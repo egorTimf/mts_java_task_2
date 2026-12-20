@@ -18,6 +18,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class WikipediaApplicationTest {
@@ -41,6 +42,7 @@ class WikipediaApplicationTest {
         }, opened::add);
         assertEquals(List.of("ЛЭТИ", "Java"), queries);
         assertEquals(List.of(articles.get(0).uri(), articles.get(0).uri()), opened);
+        assertFalse(output.contains(articles.get(0).uri().toString()));
         assertTrue(output.contains("Программа завершена"));
     }
 

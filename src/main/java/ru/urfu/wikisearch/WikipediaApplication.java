@@ -67,9 +67,8 @@ public final class WikipediaApplication {
                 browser.open(article.uri());
                 view.showMessage("Запрос на открытие статьи передан браузеру: " + article.title());
             } catch (IOException exception) {
-                view.showMessage("Не удалось открыть браузер. Откройте ссылку вручную:");
+                view.showMessage("Не удалось открыть браузер. Откройте ссылку вручную: " + article.uri());
             }
-            view.showMessage(article.uri().toString());
         }
     }
 }
